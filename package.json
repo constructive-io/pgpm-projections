@@ -36,7 +36,7 @@
     "eslint-plugin-unused-imports": "^4.3.0",
     "jest": "^30.2.0",
     "lerna": "^9.0.3",
-    "makage": "^0.3.0",
+    "makage": "^0.8.3",
     "pgsql-test": "^5.20.16",
     "pnpm-policy": "^0.2.2",
     "prettier": "^3.7.4",

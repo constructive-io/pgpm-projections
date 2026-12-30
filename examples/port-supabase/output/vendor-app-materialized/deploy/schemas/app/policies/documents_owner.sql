@@ -1,6 +1,6 @@
 BEGIN;
 
-ALTER TABLE app.documents 
+ALTER TABLE app.documents
   ENABLE ROW LEVEL SECURITY;
 
 CREATE POLICY documents_owner
