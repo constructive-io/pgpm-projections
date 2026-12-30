@@ -6,9 +6,9 @@ CREATE TABLE app.documents (
   title text NOT NULL
 );
 
-ALTER TABLE app.documents 
+ALTER TABLE app.documents
   ADD CONSTRAINT documents_owner_fkey
-    FOREIGN KEY(owner)
+    FOREIGN KEY (owner)
     REFERENCES auth.users (id);
 
 GRANT SELECT, INSERT ON app.documents TO authenticated;
